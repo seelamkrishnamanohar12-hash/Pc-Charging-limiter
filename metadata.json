@@ -1,0 +1,6 @@
+{
+  "name": "ChargeCap",
+  "description": "Laptop battery charge limiter to stop charging at 80% with live Battery API alerts and downloadable native Windows, macOS, and Linux hardware limit scripts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
